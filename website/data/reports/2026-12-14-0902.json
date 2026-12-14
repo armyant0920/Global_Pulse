@@ -1,0 +1,254 @@
+{
+  "report_id": "2026-12-14-0902",
+  "generated_at": "2026-12-14T09:02:00+08:00",
+  "version": "1.0",
+
+  "editorial": {
+    "title": "東北亞三角重組、CS2首登東南亞、Amazon開源AI破兆參數：十二月第二週全球脈衝",
+    "summary": "本期涵蓋日本、南韓、中國、美國、新加坡（東南亞）、全球及西非迦納，共收6則重大新聞、1篇跨地區比較（東北亞三角外交）、1則冷門地區（迦納），合計10則。\n\n本期三個最值得優先關注的重點：一、東北亞三角外交裂解加速——日本在2026年持續靠近南韓，但本月中國海警在尖閣海域強硬驅逐日本船隻，日中關係進一步冷凍，三邊峰會遙遙無期；二、亞馬遜開源AI模型Ergo橫空出世——千億參數開源模型登場，Meta Llama等競品面臨更激烈競爭，但「開源」背後是否是鎖定AWS雲端生態的商業策略，業界評價分歧；三、CS2大賽史上首度移師東南亞——新加坡主辦PGL Major，電競賽事地緣版圖東移趨勢清晰可見。\n\n與此同時，韓國院線進入多年最深寒冬（本土片連兩個月未破百萬），全球貿易則創歷史新高（41兆美元），日本央行加息在即（31年最高水準）。冷門地區本期選西非迦納，當地銀行業遭網路攻擊後被迫限制提款，是非洲數位金融脆弱性的一個縮影。",
+    "regions_covered": ["南韓", "新加坡", "美國", "日本", "中國", "全球", "迦納"],
+    "topics_covered": ["軟性生活議題", "AI與科技", "地緣政治", "經濟與貿易", "民主與威權治理"],
+    "highlights": [
+      "日本靠向南韓之際，中日海警對峙令東北亞三角外交更趨緊張",
+      "Amazon Ergo開源AI：千億參數挑戰市場，開放姿態或意在鎖定AWS生態",
+      "CS2大賽首登東南亞，新加坡主辦PGL Major彰顯電競版圖東移"
+    ],
+    "stats": {
+      "total_items": 10,
+      "news_items": 6,
+      "comparison_items": 3,
+      "wildcard_items": 1
+    }
+  },
+
+  "items": [
+    {
+      "id": "item-001",
+      "type": "news",
+      "title_zh": "東南亞史上第一次：CS2 PGL新加坡Major進入淘汰賽，FUT與G2領軍",
+      "title_original": "PGL Major Singapore 2026 Playoffs: Counter-Strike's First Southeast Asia Major",
+      "one_liner": "CS2系列首次登陸東南亞，PGL新加坡Major淘汰賽本週12月10至13日決勝負",
+      "summary": "Counter-Strike 2（CS2）年度最大賽事PGL Major 2026於十一月下旬至十二月上旬在新加坡分三階段舉行，並於12月10日至13日進入淘汰賽。賽事獎金池達125萬美元。這是CS（包含前身CS:GO）系列賽事歷史上首次在東南亞舉辦Major等級比賽，意義超越競技本身。Stage 2以FUT Esports三戰全勝最為亮眼；G2以冷門勝出Vitality晉級；NIP在闊別四年後重返Major決賽舞台。FaZe以1-3戰績遭淘汰。東南亞電競市場近年快速成長，從印尼、越南到馬來西亞都有龐大玩家基礎，主辦方主動選擇新加坡，象徵全球電競賽事主辦重心的戰略性東移。",
+      "why_read": "CS2 Major首度移師東南亞，不只是賽事地點的改變，而是電競產業承認東南亞市場已具備足夠的基礎設施與觀眾規模。台灣的CS2玩家群雖然不及韓日龐大，但這個區域性轉向對整個亞太電競生態都有指標意義。",
+      "topic_tags": ["軟性生活議題"],
+      "region": "新加坡",
+      "importance": "major",
+      "source": {
+        "media_name": "esports.gg",
+        "media_country": "美國",
+        "source_tier": "B",
+        "source_tier_note": "電競專業媒體",
+        "url": "https://esports.gg/news/counter-strike/playoffs-cs2-singapore-major-2026-results/",
+        "original_language": "en",
+        "fetched_at": "2026-12-14T09:02:00+08:00"
+      }
+    },
+    {
+      "id": "item-002",
+      "type": "news",
+      "title_zh": "Amazon正式推出首個自研開源AI模型Ergo，千億參數挑戰Meta Llama",
+      "title_original": "Amazon releases its first open-weight model Ergo to protect enterprise 'exhaust'",
+      "one_liner": "亞馬遜12月1日發布開源AI模型Ergo，總參數達1.1兆，直攻企業程式撰寫市場",
+      "summary": "亞馬遜於2026年12月1日正式發布首款自行研發的開源（open-weight）AI模型「Ergo」。模型採用混合專家（Mixture-of-Experts）架構，總參數1.1兆、每次推理激活約550億個參數，主攻企業級程式撰寫與自動化代理（agentic）任務。模型以免費商業授權釋出，可在企業私有基礎設施運行，也可透過亞馬遜Bedrock雲端平台使用。亞馬遜宣稱Ergo在內部基準測試上優於市場所有開源模型，也超越GPT-5.5等閉源競品。然而TechCrunch等媒體指出，亞馬遜尚未在通用外部基準（如MMLU、HumanEval）發布成績，「開源」之名或意在鼓勵企業將資料與工作流留在AWS生態圈中。",
+      "why_read": "亞馬遜進場開源AI市場，讓Meta Llama的壟斷地位受到挑戰。更值得關注的是，各大雲端巨頭紛紛以「開放」之名爭奪企業用戶——台灣企業在選擇AI基礎設施時，「開源」是否等於「自由」這個問題已無法迴避。",
+      "topic_tags": ["AI與科技"],
+      "region": "美國",
+      "importance": "major",
+      "source": {
+        "media_name": "TechCrunch",
+        "media_country": "美國",
+        "source_tier": "A",
+        "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+        "original_language": "en",
+        "fetched_at": "2026-12-14T09:02:00+08:00"
+      }
+    },
+    {
+      "id": "item-003",
+      "type": "news",
+      "title_zh": "韓國院線寒冬：本土電影連兩個月無破百萬，好萊塢強片臨壓境",
+      "title_original": "South Korean cinema confronts its toughest year in decades",
+      "one_liner": "韓國本土片連兩個月無一破百萬觀影人次，院線蕭條遇上好萊塢大片壓境",
+      "summary": "2026年十二月初，韓國電影業面臨數十年最嚴峻的考驗：連續兩個月以上，沒有任何一部韓國本土電影的觀影人次突破百萬。上一部創下亮眼成績的本土作品是《王撒男》（Wangsanam），但熱潮退去之後市場陷入沉寂。目前在映的《Snowfall》（主演：具教煥）以剛突破120萬的成績相對亮眼，但無法撐起整個市場。十二月中旬，好萊塢強片《復仇者聯盟：末日》（Avengers: Doomsday）和《沙丘：第三章》（Dune: Part 3）即將上映，市場普遍預期進口片將主導整個聖誕檔期。韓國文化部已將電影業列為最需支援的產業，總統及閣員相繼公開前往電影院表態支持。明年一月上映的《國際市場2》已確定排檔，業界寄予厚望。",
+      "why_read": "韓流在全球持續擴張之際，本土票房卻在塌陷。OTT平台的衝擊、製作成本飆升、觀眾習慣改變——這些全球影視業的共同問題在韓國本土市場以最尖銳的方式呈現，對正在謀求擴張的台灣電影業而言也是一面鏡子。",
+      "topic_tags": ["軟性生活議題"],
+      "region": "南韓",
+      "importance": "major",
+      "source": {
+        "media_name": "경향신문 (Kyunghyang Shinmun)",
+        "media_country": "南韓",
+        "source_tier": "B",
+        "source_tier_note": "韓國主流進步派報紙",
+        "url": "https://www.khan.co.kr/en/article/202612020906007",
+        "original_language": "ko",
+        "fetched_at": "2026-12-14T09:02:00+08:00"
+      }
+    },
+    {
+      "id": "item-004",
+      "type": "news",
+      "title_zh": "日本央行本月底升息在即，1.5%利率將是三十一年最高",
+      "title_original": "Bank of Japan expected to raise policy rate to 1.5% in December",
+      "one_liner": "BOJ總裁罕見放話，市場幾乎鎖定12月17-18日升息至1.5%的三十一年高點",
+      "summary": "日本央行（BOJ）總裁植田和男在2026年12月初表示，將在12月17至18日的貨幣政策決議中做出「適當決定」——市場普遍解讀為升息預告。若成真，日本政策利率將從1.25%升至1.5%，不僅是2026年第三度升息，更是1995年以來三十一年的最高水準。植田的表態令日圓相對走強、日本公債殖利率上升。背景因素包括通膨持續高於目標、就業市場緊俏，以及日圓前期的貶值壓力。各大分析機構多預期下次升息在2027年四月，最終利率目標在1.75%至2%左右。值得注意的是，紐西蘭央行同週已將政策利率升至3%，呼應全球多個主要經濟體持續緊縮的趨勢。",
+      "why_read": "日本長達三十年的超低利率時代正式進入收尾階段，對全球套利交易（carry trade）、日圓匯率，以及台灣半導體出口商的匯率風險都有直接影響。這是本期在金融層面最值得追蹤的發展。",
+      "topic_tags": ["經濟與貿易"],
+      "region": "日本",
+      "importance": "major",
+      "source": {
+        "media_name": "The Nation Thailand",
+        "media_country": "泰國",
+        "source_tier": "B",
+        "source_tier_note": "泰國主流英文媒體，轉引路透社報導",
+        "url": "https://www.nationthailand.com/news/world/40074498",
+        "original_language": "en",
+        "fetched_at": "2026-12-14T09:02:00+08:00"
+      }
+    },
+    {
+      "id": "item-005",
+      "type": "news",
+      "title_zh": "聯合國貿發報告：2026年全球貿易總額有望突破41兆美元歷史新高",
+      "title_original": "Global trade set to reach record $41 trillion in 2026",
+      "one_liner": "UNCTAD十二月報告確認：2026年全球貿易總額料達41兆美元，五年內成長逾5兆",
+      "summary": "聯合國貿易和發展會議（UNCTAD）於2026年12月3日發布最新「全球貿易更新」，預測本年度全球商品與服務貿易總額將達約41兆美元，較前一年增加逾5兆美元，創下歷史新高。報告指出，本輪貿易增長高度集中於全球最大貿易夥伴之間，中小型開發中國家受益有限，結構性不平衡加劇。UNCTAD並警告，地緣政治風險已取代貿易政策爭端，成為全球經濟最主要的不確定來源，中東局勢對油氣市場的持續衝擊是核心因素。在個別數據方面，台灣11月出口年增44.8%，顯示半導體需求旺盛；德國同期出口則月減2.1%，反映歐洲工業持續疲軟，兩者的強烈對比呈現供應鏈重組下各國的不同命運。",
+      "why_read": "貿易總量創新高的背後是高度不均的分配——台灣出口亮眼，德國卻滑落；供應鏈重組讓部分國家暴富，部分國家被邊緣化。這是觀察全球化走向最直接的一份數據。",
+      "topic_tags": ["經濟與貿易"],
+      "region": "全球",
+      "importance": "major",
+      "source": {
+        "media_name": "UNCTAD",
+        "media_country": "瑞士（聯合國機構）",
+        "source_tier": "A",
+        "source_tier_note": "聯合國貿易和發展會議官方報告",
+        "url": "https://unctad.org/news/global-trade-set-reach-record-41-trillion-2026",
+        "original_language": "en",
+        "fetched_at": "2026-12-14T09:02:00+08:00"
+      }
+    },
+    {
+      "id": "item-006",
+      "type": "news",
+      "title_zh": "中國海警強硬驅逐日本船隻於尖閣附近，日中外交持續降溫",
+      "title_original": "China Coast Guard expels Japanese vessel off Diaoyu Islands",
+      "one_liner": "中國海警在尖閣（釣魚台）附近驅逐日本船隻，兩國外交摩擦再度升級",
+      "summary": "中國海警船近期在釣魚台（日本稱尖閣群島）附近海域強行驅逐日本船隻。這是2026年下半年以來，中日之間在尖閣海域衝突頻率升高的一個縮影。背景是中日關係自年初以來的持續惡化——北京以台灣問題為由拒絕日本提議的三方領導人峰會，日本則在中國的反對下持續強化對台軍事協作的輿論準備。此次海警事件發生的時機，正值日本主動加強對南韓外交接觸，分析人士認為東京此舉部分是對中國強硬姿態的反制佈局。日本官方就此次驅逐事件提出正式抗議，中國外交部則重申對釣魚台的主權立場。",
+      "why_read": "台灣海峽與尖閣群島的緊張性質是相互連動的——中國強化在尖閣的存在，向日本傳遞的訊息之一就是「台灣問題上不要干涉」。這個連動的邏輯，對理解日本為何急著拉近與南韓的關係至關重要。",
+      "topic_tags": ["民主與威權治理"],
+      "region": "日本",
+      "importance": "major",
+      "source": {
+        "media_name": "The Standard",
+        "media_country": "香港",
+        "source_tier": "B",
+        "source_tier_note": "香港英文財經媒體",
+        "url": "https://www.thestandard.com.hk/china/article/350604/China-Coast-Guard-expels-Japanese-vessel-off-Diaoyu-Islands",
+        "original_language": "en",
+        "fetched_at": "2026-12-14T09:02:00+08:00"
+      }
+    },
+    {
+      "id": "item-007",
+      "type": "comparison",
+      "title_zh": "東北亞三角重組：日本靠向韓國、中國各打算盤，台灣在裂縫中看見什麼",
+      "comparison_topic": "日中韓三邊外交格局的當前重組",
+      "regions": ["日本", "南韓", "中國"],
+      "narrative": "2026年，東北亞三邊外交格局出現了明顯的裂解與重組。日本首相石破茂自年初以來持續主動靠向南韓——1月在奈良舉行領導人峰會，5月在安東繼續加碼擴大石油與液化天然氣合作。這一系列動作的背後，是中日關係持續惡化的現實：北京以台灣問題為由拒絕了日本提議的三方領導人峰會，本月中國海警在尖閣海域的強硬行動，讓海洋主權摩擦再度升溫。\n\n南韓的處境最為微妙。首爾既需要日本在安全合作上的支撐（已於2025至2026年間強化GSOMIA軍情共享），又不願放棄中國這個龐大的出口市場。李在明政府的策略是「分開處理」：安全問題靠向美日，經貿問題維持對中接觸。這種精算下的均衡立場讓南韓在外交上看似左右逢源，但實際上是在兩個大國的戰略對抗中不斷走鋼索。\n\n中國的策略則是明顯的分化操作：對日本採強硬姿態（強調台灣問題，拒絕讓步技術出口管制爭議），對韓國則釋放善意（主動訪問首爾、暗示恢復觀光客）。北京的算盤是：如果能讓南韓在美日韓三邊架構上與日本保持距離，就能削弱美國在東北亞的戰略整合。\n\n從台灣的角度看，這場三方博弈有一個關鍵觀察點：日本的對台認知已明顯從「避免被捲入」轉向「認為台灣局勢與自身安全不可分割」，日韓安全合作的深化客觀上也為台灣提供了更多的戰略支撐。但南韓政府對此保持刻意的沉默——不願公開表態台灣問題，以免刺激北京。\n\n2026年最特別之處，是中日關係已越過某個隱性門檻：連官方對話的正常管道都不再暢通，日中峰會的可能性在年底看起來比年初更遙遠。這是1972年邦交正常化以來最長的一段官方接觸空窗期之一。",
+      "comparison_table": {
+        "dimensions": ["政府立場", "媒體焦點", "民間反應", "與台灣的差異"],
+        "rows": [
+          {
+            "region": "日本",
+            "values": [
+              "主動靠向南韓、強化日韓安保合作；對中強硬，就尖閣衝突提出正式抗議，三方峰會已實質破局",
+              "聚焦日中外交惡化與日韓關係修復的並行發展；尖閣海警事件獲大篇幅報導",
+              "對中國不信任感上升，但對韓國文化接受度提升（K-pop、韓食在日本滲透率增加）",
+              "日本對台灣海峽安全的認知已明確連結自身利益，與台灣有最深的戰略共鳴，但公開程度仍謹慎"
+            ]
+          },
+          {
+            "region": "南韓",
+            "values": [
+              "安全上靠向美日、經貿上維持對中接觸，採雙軌分離策略；不公開表態台灣問題",
+              "聚焦李-石破峰會外交成果及中國市場恢復的可能性；對尖閣議題報導相對低調",
+              "對中態度仍低迷（薩德後遺症延續），對日態度因歷史問題有分歧，但年輕世代對日韓文化交流持正面態度",
+              "南韓的「均衡外交」困境與台灣有類比性，但韓國對中經貿相互依存更深，外交操作空間更小"
+            ]
+          },
+          {
+            "region": "中國",
+            "values": [
+              "對日強硬（海警行動、拒絕峰會）；對韓軟化（貿易接觸、釋放旅遊信號），意圖分化美日韓三邊聯盟",
+              "官媒強調對日立場「正當合理」；對韓報導聚焦「合作空間」，呈現明顯的兩套話語體系",
+              "網路輿論對日情緒負面；但對韓流（K-pop、韓劇）相對友好，出現官方論述與民間消費的內部矛盾",
+              "台灣問題是中國對日強硬的核心依據，北京在外交上將「台灣問題」與「尖閣問題」綁在一起作為籌碼"
+            ]
+          }
+        ]
+      },
+      "why_read": "東北亞的三角格局正以台灣海峽為軸心重組——理解日中韓三邊各自的算計，是理解台灣當前戰略處境最直接的方式之一。這個比較不是抽象地緣分析，而是當下每週都在演進的具體外交格局。",
+      "topic_tags": ["民主與威權治理", "地緣政治"],
+      "importance": "major",
+      "sources": [
+        {
+          "media_name": "Bloomberg Law",
+          "media_country": "美國",
+          "source_tier": "A",
+          "url": "https://news.bloomberglaw.com/international-trade/japan-south-korea-seek-deeper-ties-as-china-tensions-rise",
+          "original_language": "en",
+          "fetched_at": "2026-12-14T09:02:00+08:00",
+          "supports_region": "日本"
+        },
+        {
+          "media_name": "South China Morning Post",
+          "media_country": "香港",
+          "source_tier": "A",
+          "url": "https://www.scmp.com/week-asia/politics/article/3339886/south-korea-japan-summit-exposes-strategic-divide-amid-great-power-tensions",
+          "original_language": "en",
+          "fetched_at": "2026-12-14T09:02:00+08:00",
+          "supports_region": "南韓"
+        },
+        {
+          "media_name": "Al Jazeera",
+          "media_country": "卡達",
+          "source_tier": "A",
+          "url": "https://www.aljazeera.com/news/2026/1/6/can-china-and-south-korea-reset-complex-ties-after-xi-lee-summit",
+          "original_language": "en",
+          "fetched_at": "2026-12-14T09:02:00+08:00",
+          "supports_region": "中國"
+        },
+        {
+          "media_name": "The Standard",
+          "media_country": "香港",
+          "source_tier": "B",
+          "source_tier_note": "香港英文財經媒體",
+          "url": "https://www.thestandard.com.hk/china/article/350604/China-Coast-Guard-expels-Japanese-vessel-off-Diaoyu-Islands",
+          "original_language": "en",
+          "fetched_at": "2026-12-14T09:02:00+08:00",
+          "supports_region": "中國"
+        }
+      ]
+    },
+    {
+      "id": "item-008",
+      "type": "wildcard",
+      "title_zh": "迦納銀行業遭網路攻擊，金融系統緊急限制提款",
+      "title_original": "Ghana Limits Bank Withdrawals over Cyber-attack Targeting Financial System",
+      "one_liner": "迦納金融系統十二月初遭網路攻擊，銀行被迫限制現金提款以應急",
+      "summary": "西非國家迦納於2026年12月初爆發針對金融系統的網路攻擊事件，主管機關隨即要求銀行業限制現金提款，以防止資產外流並穩定系統安全。這是迦納近年來最嚴重的數位金融安全事件之一。迦納是西非數位金融滲透率最高的國家之一，行動支付（mobile money）的普及使大量交易已轉移到數位渠道，但同時也讓整個金融系統更容易成為網路攻擊目標。迦納央行（BOG）及相關監管機構尚未公開說明攻擊的具體規模與損失金額。事件發生時，正值西非地區多國面臨財政壓力，外界關注此次攻擊是否會引發更廣泛的金融信心危機。",
+      "why_read": "迦納是西非最積極推動數位金融轉型的國家之一，這次事件正好說明：數位化越快，系統脆弱性的曝險就越高。非洲的數位金融實驗幾乎不出現在亞洲媒體，但它正在快速擴展且充滿風險，值得關注。",
+      "topic_tags": ["AI與科技", "民生"],
+      "region": "迦納",
+      "importance": "wildcard",
+      "source": {
+        "media_name": "Africa Center for Strategic Studies",
+        "media_country": "美國（非洲事務研究機構）",
+        "source_tier": "B",
+        "source_tier_note": "美國國防大學旗下非洲事務智庫，每日媒體回顧",
+        "url": "https://africacenter.org/daily-media-review/africa-media-review-for-december-1-2026/",
+        "original_language": "en",
+        "fetched_at": "2026-12-14T09:02:00+08:00"
+      }
+    }
+  ]
+}
