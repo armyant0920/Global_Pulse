@@ -1,0 +1,291 @@
+{
+  "report_id": "2026-12-21-0900",
+  "generated_at": "2026-12-21T09:00:00+08:00",
+  "version": "1.0",
+  "editorial": {
+    "title": "日本設內容國家隊、美國管制 AI 晶片、喬治亞禁代孕：十二月第三週全球脈衝",
+    "summary": "本期涵蓋日本、南韓、中國、越南、美國、奈及利亞、德國與喬治亞八個地區，共 10 則（含比較單元）。這期刻意把政治題壓到零：上期比較單元為東北亞政治外交，本期改走非政治路線，以遊戲與內容產業為比較題，對照日本設國家隊、韓國靠中韓關係鬆動重返中國、中國市場創高三種路徑。另外兩條線值得看：越南生育率低於目標、多地加碼補助，顯示少子化已從東亞北部蔓延到東南亞；喬治亞全面禁止代孕，則是高加索小國的社會立法個案。美國參院通過 AI 晶片出口管制，是本期唯一帶有地緣色彩的新聞。冷門補充為喬治亞。部分來源為 11 月下旬至 12 月初的報導，已在內文標注。本期網路環境無法開啟部分網站全文，摘要以搜尋結果顯示內容為準。",
+    "regions_covered": [
+      "日本",
+      "南韓",
+      "中國",
+      "越南",
+      "美國",
+      "奈及利亞",
+      "德國",
+      "喬治亞"
+    ],
+    "topics_covered": [
+      "軟性生活議題",
+      "AI與科技",
+      "民生",
+      "科學與健康",
+      "氣候與環境政策",
+      "經濟與貿易",
+      "文化與社會議題"
+    ],
+    "highlights": [
+      "日本擬設統一內容產業支援機構",
+      "越南生育率低於目標、地方加碼補助",
+      "美國參院通過 AI 晶片出口管制",
+      "喬治亞全面禁止代孕"
+    ],
+    "stats": {
+      "total_items": 10,
+      "news_items": 6,
+      "comparison_items": 3,
+      "wildcard_items": 1
+    }
+  },
+  "items": [
+    {
+      "id": "item-001",
+      "type": "news",
+      "title_zh": "日本政府擬設統一內容產業支援機構，一併管遊戲、動漫與海外盜版",
+      "title_original": "Japan's government approves plan for new agency to back games, anime and anti-piracy in 2027",
+      "one_liner": "日本特別小組通過新機構構想，2027 年成立。",
+      "summary": "日本政府的內容產業專責特別小組 12 月 18 日召開第四次會議，通過報告，提議成立統一的公共機構，協助遊戲、動漫、漫畫、音樂與真人影視五大領域拓展海外市場，並把打擊海外盜版納入職責。報導指出，政府目標是 2027 年完成立法並成立機構，但具體的反盜版作法尚未決定。這項構想延續文化廳先前開發的反盜版 AI 工具，該工具在國內測試中對動漫網站與漫畫網站的判斷準確率分別為 89.3% 與 94.0%，預計明年三月完成。多家媒體是引述報告草案，細節仍可能調整。",
+      "why_read": "日本把軟實力出口從民間自發改為國家隊統籌，並直接處理盜版問題，可對照台灣文化內容產業的政策做法。",
+      "topic_tags": [
+        "軟性生活議題"
+      ],
+      "region": "日本",
+      "importance": "major",
+      "source": {
+        "media_name": "Inven Global",
+        "media_country": "南韓",
+        "source_tier": "B",
+        "source_tier_note": "en",
+        "url": "韓國遊戲產業媒體英文版，轉述日本官方小組會議內容",
+        "original_language": "https://www.invenglobal.com/articles/30226/japans-government-approves-plan-for-new-agency-to-back-games-anime-and-anti-piracy-in-2027",
+        "fetched_at": "2026-12-21T09:00:00+08:00"
+      }
+    },
+    {
+      "id": "item-002",
+      "type": "news",
+      "title_zh": "韓國三大遊戲廠備戰重返中國市場",
+      "title_original": "K-Game Firms Push Back Into China as Beijing Eases Curbs",
+      "one_liner": "中韓談判緩解版號疑慮，Nexon 等廠商準備登陸。",
+      "summary": "《首爾經濟日報》報導，隨著韓中貿易協議談判讓遊戲版號審查的不確定性降溫，Nexon、NCSOFT、Netmarble 等韓國大廠正準備在中國推出遊戲。該報形容北京對韓國遊戲的限制有放寬跡象，業界對解禁抱持期待。此報導刊於 11 月下旬，屬較早期的動向，後續仍須觀察版號是否實際發放。報導同時反映韓國業界在本土市場成長放緩下，把中國視為重要的新增量來源。",
+      "why_read": "遊戲版號常被視為外交氣氛的溫度計，這則能看出中韓關係回暖如何先在娛樂產業顯現。",
+      "topic_tags": [
+        "軟性生活議題"
+      ],
+      "region": "南韓",
+      "importance": "normal",
+      "source": {
+        "media_name": "Seoul Economic Daily",
+        "media_country": "南韓",
+        "source_tier": "B",
+        "source_tier_note": "en",
+        "url": "韓國主流經濟日報英文版",
+        "original_language": "https://en.sedaily.com/economy/2026/11/24/k-game-firms-push-back-into-china-as-beijing-eases-curbs",
+        "fetched_at": "2026-12-21T09:00:00+08:00"
+      }
+    },
+    {
+      "id": "item-003",
+      "type": "news",
+      "title_zh": "越南生育率估降至 1.90，多地加碼發放生育補助",
+      "title_original": "Mức sinh tiếp tục giảm, 5 địa phương nâng mức hỗ trợ sinh con",
+      "one_liner": "越南生育率未達目標，五地方政府加碼現金補助。",
+      "summary": "越南《勞動報》報導，官方估計 2026 年越南總生育率為每名女性 1.90 個孩子，低於 1.96 的目標。為了回應生育率持續下滑，胡志明市與峴港對符合資格的女性提供 500 萬越盾補助，河內為 400 萬越盾，海防 300 萬越盾，林同省 250 萬越盾，共五個地方提高支持額度。報導同時提到新的《人口法》已於 2026 年 7 月 1 日起施行。越南過去長期以控制人口為政策重心，如今轉向鼓勵生育，與東亞鄰國面對的少子化課題逐漸趨同。",
+      "why_read": "這是越南從「控制人口」轉向「鼓勵生育」的地方執行面，能與台灣、韓國的少子化政策成效對照。",
+      "topic_tags": [
+        "民生",
+        "科學與健康"
+      ],
+      "region": "越南",
+      "importance": "major",
+      "source": {
+        "media_name": "Lao Động",
+        "media_country": "越南",
+        "source_tier": "B",
+        "source_tier_note": "vi",
+        "url": "越南全國性報紙，屬工會系統",
+        "original_language": "https://news.laodong.vn/y-te/muc-sinh-tiep-tuc-giam-5-dia-phuong-nang-muc-ho-tro-sinh-con-1818582.ldo",
+        "fetched_at": "2026-12-21T09:00:00+08:00"
+      }
+    },
+    {
+      "id": "item-004",
+      "type": "news",
+      "title_zh": "美國參議院通過 AI 晶片出口管制法案，矛頭對準中國",
+      "title_original": "AI Chip Export Controls Pass US Senate in Measure Aimed at China",
+      "one_liner": "先進晶片出口限制法案過參院，待眾院表決。",
+      "summary": "彭博報導，美國參議院 12 月 20 日通過一項限制先進 AI 晶片與設備輸出的出口管制立法，目標是限縮中國取得相關技術，法案接下來送交眾議院表決。其他報導指出，截至 12 月中旬美國國會尚未通過聯邦層級的 AI 綜合法規；中國外交部先前已表態「堅決反對」美國的晶片相關條款，但截至 12 月 10 日未宣布反制措施。本則為彭博標題與外界彙整的重點，法案具體條文與眾院時程需待後續報導確認。",
+      "why_read": "AI 監管在美國目前主要以晶片出口管制的形式出現，而非規範 AI 應用本身，這與歐盟的路線形成對比。",
+      "topic_tags": [
+        "AI 與科技",
+        "經濟與貿易"
+      ],
+      "region": "美國",
+      "importance": "major",
+      "source": {
+        "media_name": "Bloomberg",
+        "media_country": "美國",
+        "source_tier": "A",
+        "source_tier_note": "en",
+        "url": null,
+        "original_language": "https://bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
+        "fetched_at": "2026-12-21T09:00:00+08:00"
+      }
+    },
+    {
+      "id": "item-005",
+      "type": "news",
+      "title_zh": "奈及利亞修訂 2026–2030 國家青年政策，要推進到各州與地方",
+      "title_original": "FG reaffirms commitment to implement revised national youth policy across 36 states, others",
+      "one_liner": "舊框架 2023 年到期，新版青年政策下放地方。",
+      "summary": "奈及利亞《Blueprint》報導，聯邦青年事務部表示將把 2026–2030 年國家青年政策草案推向 36 個州與地方層級執行，因為前一版框架已於 2023 年到期。同一時期，一份涵蓋肯亞、奈及利亞、南非等八國的跨國報告指出，非洲青年政策的落實不力是就業成長的瓶頸；另有奈及利亞民間組織認為，青年選民若願意投票，可能成為 2027 大選的關鍵票倉。這些說法來自不同機構，彼此並未互相背書。",
+      "why_read": "非洲人口結構極度年輕，青年政策能否落地直接影響就業與政治，這是台灣媒體很少追蹤的一塊。",
+      "topic_tags": [
+        "民生"
+      ],
+      "region": "奈及利亞",
+      "importance": "normal",
+      "source": {
+        "media_name": "Blueprint",
+        "media_country": "奈及利亞",
+        "source_tier": "B",
+        "source_tier_note": "en",
+        "url": "奈及利亞主流報紙",
+        "original_language": "https://blueprint.ng/fg-reaffirms-cmmitment-to-implement-revised-national-youth-policy-across-36-states-others/",
+        "fetched_at": "2026-12-21T09:00:00+08:00"
+      }
+    },
+    {
+      "id": "item-006",
+      "type": "news",
+      "title_zh": "德國 2027 展望：能源負擔與供應安全決定梅爾茨政府成績單",
+      "title_original": "Preview 2027: Implementation and affordability of energy plans will shape Merz government's future",
+      "one_liner": "電價與供氣安全成為德國明年最大考驗。",
+      "summary": "德國能源與氣候媒體 Clean Energy Wire 在 12 月 18 日的 2027 年展望中指出，能源方案的落實與負擔能力，將決定梅爾茨政府的未來。報導提到新版《再生能源法》預計 1 月 1 日生效（尚待確認），全球液化天然氣價格居高不下，歐洲可能更依賴儲氣，使明年夏天補氣更為困難。另一則 12 月 17 日簡訊指出德國宣布為一月下半月額外供氣公開招標，容量 21.3 吉瓦，同時有監測委員會警告電網併網不足、可調度電源與氫能進度停滯，威脅轉型目標。",
+      "why_read": "能源轉型在德國已從理想話題變成電費與供應安全的現實考驗，與台灣的能源爭論有可比之處。",
+      "topic_tags": [
+        "氣候與環境政策"
+      ],
+      "region": "德國",
+      "importance": "normal",
+      "source": {
+        "media_name": "Clean Energy Wire",
+        "media_country": "德國",
+        "source_tier": "B",
+        "source_tier_note": "en",
+        "url": "德國非營利能源與氣候專業新聞媒體",
+        "original_language": "https://www.cleanenergywire.org/news/preview-2027-implementation-and-affordability-energy-plans-will-shape-merz-governments-future",
+        "fetched_at": "2026-12-21T09:00:00+08:00"
+      }
+    },
+    {
+      "id": "item-007",
+      "type": "comparison",
+      "title_zh": "東亞遊戲與內容產業的三種出路：日本設國家隊、韓國找中國、中國市場創高",
+      "comparison_topic": "遊戲與內容產業政策",
+      "regions": [
+        "日本",
+        "南韓",
+        "中國"
+      ],
+      "narrative": "三個市場在 2026 年底面對的是同一個問題：本土成長趨緩之後，下一步增量從哪裡來。日本的答案偏向制度面——12 月 18 日特別小組通過的構想，要把遊戲、動漫、漫畫、音樂與真人影視統一交給一個公共機構，協助海外拓展並處理盜版。這顯示日本把內容產業當成國家級出口產業，而非各公司自行處理的事。韓國的答案偏向市場面：Seoul Economic Daily 報導，Nexon、NCSOFT、Netmarble 等大廠在中韓貿易協議談判緩解版號疑慮後，準備重返中國。對韓國業界而言，關鍵變數是北京的審查，而不是自己的政策。中國則是被爭取的那一方：相關報告顯示，2026 年中國遊戲市場實際銷售收入約 3714 億元人民幣、年增約 5.88%，PC 成長快於手遊，中國自研遊戲的海外收入也創紀錄，日本是其第二大海外手遊市場。值得注意的是，Newzoo 的年底彙整提到日本與南韓在其 2026 年預測中被下調，這與三地各自尋找新出路的動機互相呼應。需說明的是，中國市場規模數字在不同報導間單位混亂，應以人民幣數字為準並自行查證；日本構想仍屬草案，韓國解禁也尚未見到實際版號發放。",
+      "comparison_table": {
+        "dimensions": [
+          "當期動作",
+          "關鍵驅動",
+          "主要不確定性",
+          "與台灣的差異"
+        ],
+        "rows": [
+          {
+            "region": "日本",
+            "values": [
+              "特別小組通過統一內容產業支援機構構想，預計 2027 年立法成立",
+              "本土市場趨緩，加強海外輸出與反盜版",
+              "反盜版具體作法尚未決定，屬草案",
+              "台灣有文化內容策進機構，但日本此案整合範圍更廣且含反盜版"
+            ]
+          },
+          {
+            "region": "南韓",
+            "values": [
+              "Nexon、NCSOFT、Netmarble 備戰重返中國",
+              "中韓貿易協議談判緩解版號疑慮",
+              "版號是否實際放行",
+              "台灣業者同樣面對中國市場的政治風險，但規模與談判地位不同"
+            ]
+          },
+          {
+            "region": "中國",
+            "values": [
+              "2026 年遊戲市場實際銷售約 3714 億人民幣，海外收入創新高",
+              "PC 成長快於手遊，自研遊戲出海",
+              "不同媒體引用的數字單位不一，須查證",
+              "台灣為其重要的華語遊戲出口市場之一，但本期來源未直接涉及台灣"
+            ]
+          }
+        ]
+      },
+      "why_read": "同一個「成長放緩」的問題，日本用制度、韓國用外交、中國用市場規模回應，三條路線的差異本身就是看點。",
+      "topic_tags": [
+        "軟性生活議題"
+      ],
+      "importance": "major",
+      "sources": [
+        {
+          "media_name": "Inven Global",
+          "media_country": "南韓",
+          "source_tier": "B",
+          "source_tier_note": "en",
+          "url": "韓國遊戲產業媒體英文版",
+          "original_language": "https://www.invenglobal.com/articles/30226/japans-government-approves-plan-for-new-agency-to-back-games-anime-and-anti-piracy-in-2027",
+          "fetched_at": "2026-12-21T09:00:00+08:00",
+          "supports_region": "日本"
+        },
+        {
+          "media_name": "Seoul Economic Daily",
+          "media_country": "南韓",
+          "source_tier": "B",
+          "source_tier_note": "en",
+          "url": "韓國主流經濟日報",
+          "original_language": "https://en.sedaily.com/economy/2026/11/24/k-game-firms-push-back-into-china-as-beijing-eases-curbs",
+          "fetched_at": "2026-12-21T09:00:00+08:00",
+          "supports_region": "南韓"
+        },
+        {
+          "media_name": "News Minimalist",
+          "media_country": "全球",
+          "source_tier": "C",
+          "source_tier_note": "en",
+          "url": "新聞彙整聚合站，轉述中國遊戲市場年度報告；非一手來源",
+          "original_language": "https://www.newsminimalist.com/articles/chinas-2026-game-market-hits-record-yen895-trillion-pc-growth-doubles-mobile-ae10ae73",
+          "fetched_at": "2026-12-21T09:00:00+08:00",
+          "supports_region": "中國"
+        }
+      ]
+    },
+    {
+      "id": "item-008",
+      "type": "wildcard",
+      "title_zh": "喬治亞國會全面禁止代孕，外籍客戶占約 98%",
+      "title_original": "Georgia completely bans surrogacy",
+      "one_liner": "喬治亞立法禁代孕，違者最高判八年。",
+      "summary": "喬治亞國會 12 月 10 日三讀通過全面禁止代孕的法律，並在刑法中新增條文，適用對象包含本國公民。執政的喬治亞夢想黨表示，主要考量是倫理與法律風險，並稱代孕客戶約 98% 為外國人；反對黨「為了喬治亞」也支持這項法案。據其他媒體彙整，違法者可面臨三至八年徒刑，代孕母親本人免除刑責，相關公司可能被罰款、禁業或清算。2027 年 6 月 1 日前已受孕或已出生的孩子，出生登記期限延到 2028 年 4 月 1 日；提出憲法訴訟不會自動中止禁令。喬治亞在 2022 年後曾成為重要的生育旅遊中心。",
+      "why_read": "這是高加索小國的社會立法，牽涉人口販運疑慮與生育產業，在台灣少有報導，也和台灣的代孕與輔助生殖爭論可對照。",
+      "topic_tags": [
+        "文化與社會議題"
+      ],
+      "region": "喬治亞",
+      "importance": "wildcard",
+      "source": {
+        "media_name": "OC Media",
+        "media_country": "喬治亞",
+        "source_tier": "B",
+        "source_tier_note": "en",
+        "url": "高加索地區獨立區域媒體，總部位於喬治亞",
+        "original_language": "https://oc-media.org/georgia-completely-bans-surrogacy/",
+        "fetched_at": "2026-12-21T09:00:00+08:00"
+      }
+    }
+  ]
+}
