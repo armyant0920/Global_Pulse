@@ -1,0 +1,230 @@
+{
+  "report_id": "2026-12-28-0900",
+  "generated_at": "2026-12-28T09:00:00+08:00",
+  "version": "1.0",
+  "editorial": {
+    "title": "日本同婚判決遭上訴、韓國生育回升存疑、德國能源補貼年底大限：十二月第四週全球脈衝",
+    "summary": "本期為自動排程輕量版，涵蓋日本、南韓、德國、巴西、阿根廷、印度與印尼七個地區，共 8 則新聞（無比較單元）。政治題為零，非政治題占多數：日本同性婚姻判決被地方政府上訴，南韓則從評論與統計兩個角度討論生育，一邊說回升、一邊指出結婚數轉降。德國再生能源法改革卡在年底的歐盟補助核可期限；巴西縮短工時、阿根廷拿到外部資金但經濟下滑，是拉美的兩種處境。印度與印尼的兩則為醫療數位化。本期網路環境無法開啟新聞網站全文，所有摘要僅依搜尋結果顯示內容整理，部分日期與細節未能核實，已在各則標註，引用前請回原文確認。",
+    "regions_covered": [
+      "日本",
+      "南韓",
+      "德國",
+      "巴西",
+      "阿根廷",
+      "印度",
+      "印尼"
+    ],
+    "topics_covered": [
+      "文化與社會議題",
+      "軟性生活議題",
+      "民生",
+      "科學與健康",
+      "氣候與環境政策",
+      "經濟與貿易",
+      "AI與科技"
+    ],
+    "highlights": [
+      "日本地方政府上訴承認海外同婚判決",
+      "韓國出生數七年新高但結婚數轉降",
+      "德國再生能源法改革面臨年底補助大限"
+    ],
+    "stats": {
+      "total_items": 8,
+      "news_items": 7,
+      "comparison_items": 0,
+      "wildcard_items": 1
+    }
+  },
+  "items": [
+    {
+      "id": "item-001",
+      "type": "news",
+      "title_zh": "日本地方政府就承認海外同性婚姻判決提起上訴",
+      "title_original": "Japan city appeals landmark ruling recognising overseas same sex marriage",
+      "one_liner": "承認海外同婚的判決，被地方政府上訴。",
+      "summary": "報導指出，日本一處城市對一項具指標性的判決提起上訴；該判決承認在海外締結的同性婚姻。搜尋結果顯示相關法院裁定出現在 12 月上旬，但本期無法開啟全文，判決法院與上訴理由等細節請以原文為準。此案反映日本各級法院與地方政府在同性伴侶權利上的拉鋸。",
+      "why_read": "可對照台灣已立法與日本仍以訴訟推進的路徑差異。",
+      "topic_tags": [
+        "文化與社會議題"
+      ],
+      "region": "日本",
+      "importance": "major",
+      "source": {
+        "media_name": "The Standard (HK)",
+        "media_country": "香港",
+        "source_tier": "B",
+        "source_tier_note": "香港英文報章，轉載通訊社稿",
+        "url": "https://www.thestandard.com.hk/world/article/351422/Japan-city-appeals-landmark-ruling-recognising-overseas-same-sex-marriage",
+        "original_language": "en",
+        "fetched_at": "2026-12-28T09:00:00+08:00"
+      }
+    },
+    {
+      "id": "item-002",
+      "type": "news",
+      "title_zh": "韓國評論：偶像戀愛禁令其實是生育政策",
+      "title_original": "The idol dating ban is a fertility policy",
+      "one_liner": "評論認為偶像單身無子的規範影響生育觀。",
+      "summary": "《中央日報》英文版評論指出，K-pop 產業長期以偶像不得戀愛、單身無子為常態，這種明星規範可能形塑年輕人對家庭的想像，並加深韓國的生育危機。這是評論文章而非新聞報導，屬作者論點；本期無法開啟全文，內容依搜尋結果摘要整理。",
+      "why_read": "把流行文化當成人口議題的切入點，少見但有趣。",
+      "topic_tags": [
+        "軟性生活議題",
+        "文化與社會議題"
+      ],
+      "region": "南韓",
+      "importance": "normal",
+      "source": {
+        "media_name": "Korea JoongAng Daily",
+        "media_country": "南韓",
+        "source_tier": "A",
+        "source_tier_note": "韓國主流日報英文版，此篇為評論",
+        "url": "https://www.koreajoongangdaily.com/opinion/the-idol-dating-ban-is-a-fertility-policy/12981556",
+        "original_language": "en",
+        "fetched_at": "2026-12-28T09:00:00+08:00"
+      }
+    },
+    {
+      "id": "item-003",
+      "type": "news",
+      "title_zh": "韓國出生數今年前十個月創七年新高，但結婚數已轉降",
+      "title_original": "South Korea's birth rebound (SBS English)",
+      "one_liner": "出生數回升，但領先指標結婚數下滑。",
+      "summary": "搜尋結果顯示，韓國今年 1 至 10 月出生人數逾 24.3 萬，為七年來最高；但被視為生育領先指標的結婚數已轉為下降。SBS 英文版轉述《華盛頓郵報》分析，將回升歸因於民間企業的措施與結婚增加，也提到文化因素值得留意。本期無法開啟全文，數字引自搜尋結果摘要，建議對照原始統計。",
+      "why_read": "回升能否持續，要看結婚數下滑是否傳導到明後年出生數。",
+      "topic_tags": [
+        "民生",
+        "科學與健康"
+      ],
+      "region": "南韓",
+      "importance": "major",
+      "source": {
+        "media_name": "SBS News (English)",
+        "media_country": "南韓",
+        "source_tier": "A",
+        "source_tier_note": "韓國公營以外主流電視台英文版，轉述美國媒體分析",
+        "url": "https://news.sbs.co.kr/english/endPagePrintPopup.do?news_id=N1008909680",
+        "original_language": "en",
+        "fetched_at": "2026-12-28T09:00:00+08:00"
+      }
+    },
+    {
+      "id": "item-004",
+      "type": "news",
+      "title_zh": "德國再生能源法改革與電網方案進入年底衝刺",
+      "title_original": "Germany renewable energy reform package (Clean Energy Wire brief)",
+      "one_liner": "EEG 改革須在年底前取得歐盟批准，否則新案恐凍結。",
+      "summary": "據 Clean Energy Wire 的 12 月簡報，德國聯邦議會 12 月 10 日通過再生能源法（EEG）大幅修正與電網配套；由於歐盟國家補助核可將於年底到期，若 12 月 31 日前未取得國內與歐盟執委會雙重同意，1 月 1 日起新的再生能源案可能面臨補貼凍結。另有消息指歐盟成員國未能就排放交易制度改革的談判立場達成共識。最終是否通過聯邦參議院與歐盟核可，本期未能確認。",
+      "why_read": "能源轉型的難題不只在技術，也卡在補貼法規與歐盟審查時程。",
+      "topic_tags": [
+        "氣候與環境政策",
+        "經濟與貿易"
+      ],
+      "region": "德國",
+      "importance": "major",
+      "source": {
+        "media_name": "Clean Energy Wire",
+        "media_country": "德國",
+        "source_tier": "B",
+        "source_tier_note": "德國非營利能源政策新聞平台",
+        "url": "https://www.cleanenergywire.org/news/brief-11-december-26",
+        "original_language": "en",
+        "fetched_at": "2026-12-28T09:00:00+08:00"
+      }
+    },
+    {
+      "id": "item-005",
+      "type": "news",
+      "title_zh": "巴西每週工時 12 月 16 日起由 44 降至 42 小時",
+      "title_original": "Brazil work week cut to 42 hours (Rio Times roundup)",
+      "one_liner": "憲法修正案生效，週工時縮短兩小時。",
+      "summary": "《Rio Times》每日彙整指出，巴西憲法修正案 141/2026 於 12 月 16 日生效，將每週法定工時由 44 小時降至 42 小時。同一份彙整提到 IBGE 公布第三季經濟萎縮 0.4%，服務業下滑，並提到稅制改革的啟動時程順延。細節為彙整摘要，請以官方公報與原文為準。",
+      "why_read": "工時縮短與經濟轉弱同時發生，看得出勞動保障與成長壓力的拉扯。",
+      "topic_tags": [
+        "民生",
+        "經濟與貿易"
+      ],
+      "region": "巴西",
+      "importance": "normal",
+      "source": {
+        "media_name": "The Rio Times",
+        "media_country": "巴西",
+        "source_tier": "B",
+        "source_tier_note": "以拉美財經為主的英文媒體，採每日彙整形式",
+        "url": "https://riotimesonline.com/latin-american-pulse-for-tuesday-december-22-2026",
+        "original_language": "en",
+        "fetched_at": "2026-12-28T09:00:00+08:00"
+      }
+    },
+    {
+      "id": "item-006",
+      "type": "news",
+      "title_zh": "阿根廷獲 IMF 約 9 億美元撥款、中國貨幣互換啟用首筆",
+      "title_original": "Argentina: IMF disbursement and China swap line",
+      "one_liner": "外部資金到位，但 10 月經濟年減 1.8%。",
+      "summary": "《Rio Times》彙整指出，IMF 董事會 12 月 15 日核准約 9 億美元，中國則於 12 月 18 日轉入 500 億美元額度中的首筆 18 億美元，據經濟部長 Caputo 表示。同時 10 月經濟年減 1.8%，工會 12 月 21 日罷工，並預定 12 月 29 日與政府協商。數字來自彙整摘要，建議以原始來源查核。",
+      "why_read": "外部融資與國內罷工同時出現，是觀察阿根廷改革成本的窗口。",
+      "topic_tags": [
+        "經濟與貿易"
+      ],
+      "region": "阿根廷",
+      "importance": "normal",
+      "source": {
+        "media_name": "The Rio Times",
+        "media_country": "巴西",
+        "source_tier": "B",
+        "source_tier_note": "以拉美財經為主的英文媒體，採每日彙整形式",
+        "url": "https://www.riotimesonline.com/latin-american-pulse-for-monday-december-21-2026/",
+        "original_language": "en",
+        "fetched_at": "2026-12-28T09:00:00+08:00"
+      }
+    },
+    {
+      "id": "item-007",
+      "type": "news",
+      "title_zh": "印度升級 CoWIN，改用於追蹤「零劑」兒童",
+      "title_original": "India upgrades CoWIN to track all vax status",
+      "one_liner": "疫苗平台轉向找出從未接種的兒童。",
+      "summary": "Healthcare IT News 報導，印度的 CoWIN 疫苗平台正在升級，重點轉為追蹤未接種任何疫苗的零劑兒童，協助其納入全民免疫計畫。報導日期在搜尋結果中未明確標示，可能早於本期時間窗，請讀者留意。",
+      "why_read": "把疫情期間的數位基礎建設改用於日常免疫，是低成本延伸的案例。",
+      "topic_tags": [
+        "科學與健康",
+        "AI與科技"
+      ],
+      "region": "印度",
+      "importance": "normal",
+      "source": {
+        "media_name": "Healthcare IT News",
+        "media_country": "美國",
+        "source_tier": "B",
+        "source_tier_note": "醫療資訊科技產業媒體，亞洲版彙整",
+        "url": "https://www.healthcareitnews.com/news/asia/roundup-indias-cowin-track-all-vax-status-and-more-briefs",
+        "original_language": "en",
+        "fetched_at": "2026-12-28T09:00:00+08:00"
+      }
+    },
+    {
+      "id": "item-008",
+      "type": "wildcard",
+      "title_zh": "印尼衛生部長洽詢以 Starlink 連接偏遠社區衛生中心",
+      "title_original": "Indonesia explores Starlink partnership for community health centres",
+      "one_liner": "逾萬座衛生中心中約 2,200 座仍無網路。",
+      "summary": "報導指出，印尼衛生部長 Budi G. Sadikin 近期與馬斯克會面，探討以衛星網路服務偏遠地區的社區衛生中心（Puskesmas）。全國逾 1 萬座中約 2,200 座尚無網路。報導日期未在搜尋結果標明，也尚未見正式合作公布。",
+      "why_read": "群島國家的醫療數位化，最大瓶頸常是最基本的連線。",
+      "topic_tags": [
+        "科學與健康",
+        "AI與科技"
+      ],
+      "region": "印尼",
+      "importance": "wildcard",
+      "source": {
+        "media_name": "Healthcare IT News",
+        "media_country": "美國",
+        "source_tier": "B",
+        "source_tier_note": "醫療資訊科技產業媒體，亞洲版彙整",
+        "url": "https://www.healthcareitnews.com/news/asia/roundup-indonesia-considers-getting-elon-musks-satellite-internet-puskesmas-and-more",
+        "original_language": "en",
+        "fetched_at": "2026-12-28T09:00:00+08:00"
+      }
+    }
+  ]
+}
