@@ -1,0 +1,294 @@
+{
+  "report_id": "2027-01-02-1930",
+  "generated_at": "2027-01-02T19:30:00+08:00",
+  "version": "1.0",
+  "editorial": {
+    "title": "日本新成人小幅回升、韓國 LCK 接管隊伍席次、吉爾吉斯代孕案：2027 年第一週全球脈衝",
+    "summary": "本期為新年第一週，共 8 則，涵蓋日本、南韓、中國、德國、美國與吉爾吉斯。重點有三：一是年初的生活成本清單——韓國編 50 兆韓元民生方案、德國調升最低工資與兒童津貼、加州一千多項新法上路，比較單元把三地並排；二是軟性議題，韓國 LCK 因營運公司欠薪接手出售 Dplus KIA 席次，中國 12 月版號創年內單月新高，兩邊剛好呈現遊戲與電競產業的不同處境；三是日本 2027 年新成人 110 萬人，兩年來首次回升，但仍屬偏低。冷門補充來自吉爾吉斯，比什凱克民宅發現多名代孕嬰兒，與上期喬治亞禁代孕的議題接續。本期政治與經濟類各未超過上限。注意：部分德國新制在報導中仍屬草案。",
+    "regions_covered": [
+      "日本",
+      "南韓",
+      "中國",
+      "德國",
+      "美國",
+      "吉爾吉斯"
+    ],
+    "topics_covered": [
+      "民生",
+      "軟性生活議題",
+      "AI與科技",
+      "文化與社會議題",
+      "經濟與貿易"
+    ],
+    "highlights": [
+      "年初生活成本清單：韓國、德國、加州各有解法",
+      "韓國 LCK 接手出售 Dplus KIA 席次，中國版號創單月新高",
+      "吉爾吉斯代孕案延續上期喬治亞禁代孕議題"
+    ],
+    "stats": {
+      "total_items": 8,
+      "news_items": 6,
+      "comparison_items": 1,
+      "wildcard_items": 1
+    }
+  },
+  "items": [
+    {
+      "id": "item-001",
+      "type": "news",
+      "title_zh": "日本 2027 年新成人 110 萬人，兩年來首度回升但仍屬史上偏低",
+      "title_original": "新成人110万人 2027年1月1日現在の推計",
+      "one_liner": "18 歲新成人比去年多 1 萬人，仍是 1968 年以來第 4 少。",
+      "summary": "日本總務省於 12 月 31 日公布 2027 年 1 月 1 日的人口推計：18 歲的新成人為 110 萬人，比前一年增加 1 萬人，為兩年來首度回升，但在 1968 年有統計以來仍是第 4 少（前三少為 2024 年的 106 萬，以及 2025、2026 年的各 109 萬）。男性約 57 萬、女性約 54 萬。NHK 等媒體把它放在少子化長期趨勢的脈絡下報導，提醒這個小幅回升不代表出生人數反轉——日本 2025 年出生數已是連續第 10 年創新低。",
+      "why_read": "新年第一天日本媒體用「新成人人數」當少子化溫度計；這是跟台灣成人節前後常見的人口新聞可直接對照的切入點。",
+      "topic_tags": [
+        "民生",
+        "文化與社會議題"
+      ],
+      "region": "日本",
+      "importance": "normal",
+      "source": {
+        "media_name": "NHK",
+        "media_country": "日本",
+        "source_tier": "A",
+        "source_tier_note": "日本公共媒體",
+        "url": "https://news.web.nhk/newsweb/na/nd-20261231de99620",
+        "original_language": "ja",
+        "fetched_at": "2027-01-02T19:221:00+08:00"
+      }
+    },
+    {
+      "id": "item-002",
+      "type": "news",
+      "title_zh": "韓國 LCK 接手出售 Dplus KIA 聯盟席次，起因是營運公司積欠薪資",
+      "title_original": "LCK puts Dplus KIA's first- and second-team slots up for sale",
+      "one_liner": "英雄聯盟韓國職業聯賽收回席次自行招標，2027 賽季維持 10 隊。",
+      "summary": "據電競媒體 Inven Global 與多家報導，LCK 在 12 月 30 日與 Dplus KIA 的營運公司 AD Esports 達成協議，取得出售該隊一軍聯賽席次與二軍 LCK CL 席次的主導權，原因是營運方未履行參賽合約、拖欠選手與教練團款項。報導稱 LCK 將於 1 月受理意向書，目標 2 月底前與新營運商簽約，並優先保留現有選手合約與隊伍品牌；2027 LCK Cup 仍為 10 隊。不同報導對截止日說法略有出入，正式時程以 LCK 公告為準。",
+      "why_read": "韓國電競的商業模式壓力少見地以「聯盟出面接管席次」的方式攤在檯面上，可對照台灣與各地電競隊伍的營運困境。",
+      "topic_tags": [
+        "軟性生活議題"
+      ],
+      "region": "南韓",
+      "importance": "major",
+      "source": {
+        "media_name": "Inven Global",
+        "media_country": "南韓",
+        "source_tier": "B",
+        "source_tier_note": "韓國電競專門媒體",
+        "url": "https://www.invenglobal.com/articles/30660/lck-puts-dplus-kias-first-and-second-team-slots-up-for-sale",
+        "original_language": "en",
+        "fetched_at": "2027-01-02T19:222:00+08:00"
+      }
+    },
+    {
+      "id": "item-003",
+      "type": "news",
+      "title_zh": "中國 12 月核發 233 款遊戲版號，創今年單月新高，全年累計 2211 款",
+      "title_original": "今年单月新高！12月233款游戏获版号！全年共2211款",
+      "one_liner": "2026 年版號總量較 2025 年增約 25%，進口僅 72 款。",
+      "summary": "中國國家新聞出版署於 12 月 30 日公布 12 月網路遊戲審批名單，共 233 款獲批，其中國產 226 款、進口 7 款，另有 11 款辦理資訊變更，為今年單月最高。全年累計 2211 款（國產 2139、進口 72），國產版號比 2025 年的 1676 款多約 27.6%，總量較 1771 款增約 24.8%。名單含騰訊、網易、米哈遊、莉莉絲等廠商的產品。財經媒體把這視為行業「增長邏輯」轉變的訊號；以上數字為該報導引用的官方名單統計。",
+      "why_read": "去年底韓國遊戲廠正盤算重返中國市場，這份年終版號數字讓人看到中國自家供給的規模，進口版號只占約 3%。",
+      "topic_tags": [
+        "軟性生活議題"
+      ],
+      "region": "中國",
+      "importance": "major",
+      "source": {
+        "media_name": "鳳凰網財經（ifeng）",
+        "media_country": "中國",
+        "source_tier": "B",
+        "source_tier_note": "中國大型綜合門戶網站",
+        "url": "https://finance.ifeng.com/c/8zHey00S1wW",
+        "original_language": "zh-CN",
+        "fetched_at": "2027-01-02T19:223:00+08:00"
+      }
+    },
+    {
+      "id": "item-004",
+      "type": "news",
+      "title_zh": "韓國 2027 年編 50 兆韓元民生方案，主打就業、金融可及性與住房",
+      "title_original": "Gov't prioritizes job creation in 50 trillion won livelihood package for 2027",
+      "one_liner": "官方預估 2027 年成長 3.9%，政策目標是縮小「K 型」兩極化。",
+      "summary": "韓國政府公布 2027 年 50 兆韓元（約 375 億美元）的民生支援方案，據報導比今年增加 16 兆韓元，重點放在三塊：青年就業與職業培訓、降低負債家庭取得金融服務的門檻，以及持續擴大公共住房供給。副總理兼企劃財政部長在新年致詞中表示，若 2026 年是止住經濟頹勢的一年，2027 年要正面處理兩極分化；官方預估 2027 年經濟成長率為 3.9%，高於 2026 年的 3.8%。李在明總統的新年談話也以克服擴大的差距為主軸。",
+      "why_read": "用「民生方案」而非單純景氣數字開年，韓國政府把 K 型兩極化直接當作施政題目，值得對照台灣類似的薪資與房價討論。",
+      "topic_tags": [
+        "民生",
+        "經濟與貿易"
+      ],
+      "region": "南韓",
+      "importance": "major",
+      "source": {
+        "media_name": "Korea JoongAng Daily",
+        "media_country": "南韓",
+        "source_tier": "B",
+        "source_tier_note": "韓國主流英文報紙",
+        "url": "https://www.koreajoongangdaily.com/business/govt-prioritizes-job-creation-in-50-trillion-won-livelihood-package-for-2027/13030776",
+        "original_language": "en",
+        "fetched_at": "2027-01-02T19:224:00+08:00"
+      }
+    },
+    {
+      "id": "item-005",
+      "type": "news",
+      "title_zh": "德國 2027 年新制：最低工資升至 14.60 歐元、兒童津貼與交通票同步調整",
+      "title_original": "Was ist neu im Januar 2027?",
+      "one_liner": "1 月起最低工資、Kindergeld、德國票價格都有變動。",
+      "summary": "德國聯邦政府整理 2027 年 1 月起的法規變動。依搜尋所見的摘要，法定最低工資由每小時 13.90 歐元調升至 14.60 歐元，迷你工作（Minijob）收入上限由 603 升至 633 歐元；兒童津貼（Kindergeld）每名孩子由 259 升至 267 歐元；全國通用的 Deutschlandticket 月費由 63 升至 66.80 歐元。另有法定健保自付額與社會保險計算上限調整等項目。部分項目（如稅制改革、照護保險附加費）在報導中仍屬草案，需以聯邦法律公報為準。",
+      "why_read": "同一天，薪資與生活成本的「調漲清單」直接攤開：工資和津貼上調，但公共交通票價也漲，能看出德國民生帳的兩面。",
+      "topic_tags": [
+        "民生"
+      ],
+      "region": "德國",
+      "importance": "normal",
+      "source": {
+        "media_name": "德國聯邦政府（Bundesregierung）",
+        "media_country": "德國",
+        "source_tier": "B",
+        "source_tier_note": "政府官方網站，屬官方說法",
+        "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604",
+        "original_language": "de",
+        "fetched_at": "2027-01-02T19:225:00+08:00"
+      }
+    },
+    {
+      "id": "item-006",
+      "type": "news",
+      "title_zh": "加州 2027 年 1 月上路千餘項新法，涵蓋 AI 聊天機器人揭露與社群媒體成癮",
+      "title_original": "New California laws take aim at social media addiction, AI use, ticket sales and workers' bathroom use",
+      "one_liner": "大型企業須告知客戶正在與 AI 對話，最低工資升至 17.40 美元。",
+      "summary": "地方電視台 ABC7 與其他 NBC 地方台報導，加州有超過 1000 項新法於 2027 年 1 月 1 日生效。與科技相關的包括：大型私人企業須揭露客戶正在與 AI 聊天機器人互動，以及針對社群媒體成癮的規範；另有票務銷售與員工使用洗手間等勞動條款。州最低工資由每小時 16.90 美元升至 17.40 美元。各台的摘要挑選的法案不同，具體適用範圍與罰則需查各法條原文。同一時間，紐約的 RAISE Act 也開始要求大型前沿模型開發商通報重大安全事件。",
+      "why_read": "AI 監管在美國主要由各州推進，而不是聯邦統一立法，加州與紐約的做法可以看到這條路徑的實際落地。",
+      "topic_tags": [
+        "AI 與科技",
+        "民生"
+      ],
+      "region": "美國",
+      "importance": "normal",
+      "source": {
+        "media_name": "ABC7 News",
+        "media_country": "美國",
+        "source_tier": "B",
+        "source_tier_note": "美國地方電視台",
+        "url": "https://abc7news.com/post/new-california-laws-take-aim-social-media-addiction-ai-use-ticket-sales-workers-bathroom/20133671/",
+        "original_language": "en",
+        "fetched_at": "2027-01-02T19:226:00+08:00"
+      }
+    },
+    {
+      "id": "item-007",
+      "type": "comparison",
+      "title_zh": "2027 開年的生活帳單：韓國編預算補貼、德國調薪也調票價、加州漲工資",
+      "comparison_topic": "年初民生政策與薪資調整",
+      "regions": [
+        "南韓",
+        "德國",
+        "美國"
+      ],
+      "narrative": "三地在新年第一週都公布了與日常生活成本直接相關的措施，但走的路徑不同。韓國由中央政府出面，編列 50 兆韓元民生方案，目標鎖定青年就業、負債家庭的金融門檻與公共住房，並把「K 型兩極化」明說為施政課題，預估成長率 3.9%。德國則是法規自動調整：最低工資由 13.90 升至 14.60 歐元、Kindergeld 由 259 升至 267 歐元，同一份清單裡 Deutschlandticket 月費也由 63 升至 66.80 歐元，等於一邊補貼、一邊讓公共服務價格上漲；其中部分項目在報導中仍屬草案。美國加州則透過州法與最低工資調整（16.90 升至 17.40 美元）處理，同一批新法還碰到 AI 聊天機器人揭露與社群媒體成癮，顯示「民生」的定義已延伸到數位生活。值得注意的差別是：韓國是年度預算式的「新增投入」，德國與加州是制度性的「例行調幅」。各地媒體在用語上也不同，韓媒強調成長與兩極化，德國官方網站只列清單，美國地方台則偏向提醒民眾哪些法條影響生活。以上均為各地官方或媒體的說法，本單元未對政策成效下判斷。",
+      "comparison_table": {
+        "dimensions": [
+          "政策形式",
+          "薪資／津貼數字",
+          "媒體／官方焦點",
+          "受益或受影響對象"
+        ],
+        "rows": [
+          {
+            "region": "南韓",
+            "values": [
+              "年度預算：50 兆韓元民生方案",
+              "未列最低工資數字；成長預估 3.9%",
+              "克服 K 型兩極化、青年就業",
+              "青年、負債家庭、住房弱勢者"
+            ]
+          },
+          {
+            "region": "德國",
+            "values": [
+              "法規例行調整（部分仍屬草案）",
+              "最低工資 13.90→14.60 歐元；Kindergeld 259→267 歐元",
+              "官方清單式整理新制",
+              "勞工、有子女家庭、通勤者（票價 63→66.80 歐元）"
+            ]
+          },
+          {
+            "region": "美國",
+            "values": [
+              "州法生效：加州逾千項新法",
+              "加州最低工資 16.90→17.40 美元",
+              "AI 聊天機器人揭露、社群成癮、票務",
+              "加州消費者、勞工、青少年使用者"
+            ]
+          }
+        ]
+      },
+      "why_read": "三個經濟體在同一週用不同工具回應「生活成本」：新增預算、自動調幅、州法規範，能看出各自政府介入民生的方式。",
+      "topic_tags": [
+        "民生"
+      ],
+      "importance": "major",
+      "sources": [
+        {
+          "media_name": "Korea JoongAng Daily",
+          "media_country": "南韓",
+          "source_tier": "B",
+          "url": "https://www.koreajoongangdaily.com/business/govt-prioritizes-job-creation-in-50-trillion-won-livelihood-package-for-2027/13030776",
+          "original_language": "en",
+          "fetched_at": "2027-01-02T19:224:00+08:00",
+          "supports_region": "南韓"
+        },
+        {
+          "media_name": "The Korea Times",
+          "media_country": "南韓",
+          "source_tier": "B",
+          "url": "https://koreatimes.co.kr/economy/20261231/govt-to-tackle-economic-polarization-foster-new-growth-engines-in-2027",
+          "original_language": "en",
+          "fetched_at": "2027-01-02T19:224:00+08:00",
+          "supports_region": "南韓"
+        },
+        {
+          "media_name": "德國聯邦政府（Bundesregierung）",
+          "media_country": "德國",
+          "source_tier": "B",
+          "source_tier_note": "政府官方網站",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/gesetzliche-neuregelungen-2027-2467604",
+          "original_language": "de",
+          "fetched_at": "2027-01-02T19:225:00+08:00",
+          "supports_region": "德國"
+        },
+        {
+          "media_name": "ABC7 News",
+          "media_country": "美國",
+          "source_tier": "B",
+          "url": "https://abc7news.com/post/new-california-laws-take-aim-social-media-addiction-ai-use-ticket-sales-workers-bathroom/20133671/",
+          "original_language": "en",
+          "fetched_at": "2027-01-02T19:226:00+08:00",
+          "supports_region": "美國"
+        }
+      ]
+    },
+    {
+      "id": "item-008",
+      "type": "wildcard",
+      "title_zh": "吉爾吉斯首都發現 22 名代孕嬰兒，後續又找到 10 名，國會議長支持禁止外國人代孕",
+      "title_original": "Another 10 infants born through surrogacy found in Bishkek",
+      "one_liner": "比什凱克一處民宅查獲多名嬰兒，政府暫停 6 家私人試管診所。",
+      "summary": "吉爾吉斯當地媒體 24.kg 報導：12 月 24 日警方在比什凱克一處民宅發現 22 名由代理孕母所生的嬰兒，年齡從新生兒到約 5 個月，據報每人都有編號標記；12 月 29 日當局又確認另有 10 名代孕嬰兒，其中 9 名的生物學父母為中國籍（官員說法；另有報導稱數字為 11 名，各方說法不一）。該民宅與一家生殖中心有關，該中心代理主任已被拘留。據報衛生部暫停 6 家私人試管嬰兒診所營運，國會議長表態支持全面禁止外國人使用代孕。嬰兒的國籍與父母身分仍在調查。",
+      "why_read": "上期喬治亞剛立法禁止代孕，這期中亞的吉爾吉斯出現同類題材，顯示跨國代孕產業正在不同地區被當地社會重新檢視。",
+      "topic_tags": [
+        "文化與社會議題"
+      ],
+      "region": "吉爾吉斯",
+      "importance": "wildcard",
+      "source": {
+        "media_name": "24.kg",
+        "media_country": "吉爾吉斯",
+        "source_tier": "B",
+        "source_tier_note": "吉爾吉斯當地新聞網站",
+        "url": "https://24.kg/en/article/another-10-infants-born-through-surrogacy-found-in-bishkek",
+        "original_language": "en",
+        "fetched_at": "2027-01-02T19:227:00+08:00"
+      }
+    }
+  ]
+}
